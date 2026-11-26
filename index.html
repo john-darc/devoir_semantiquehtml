@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — John d'Arc</title>
+</head>
+<body>
+
+    <nav role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#travail">Travail</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  
+
+  <main>
+    <section id="accueil">
+      <h1>Bienvenue sur mon portfolio</h1>
+      <p>Développeur, créateur numérique et passionné de projets concrets.</p>
+    </section>
+
+    <section id="a-propos">
+      <h2>À propos</h2>
+      <p>
+        Je conçois des applications web, des contenus multimédias et des solutions
+        pratiques en accordant une attention particulière à la structure et à la clarté.
+      </p>
+      <img
+        src="profile.jpg"
+        alt="Portrait de John d'Arc souriant dans un studio"
+        width="240"
+      />
+    </section>
+
+    <section id="travail">
+      <h2>Travail</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Nom du projet</th>
+            <th scope="col">Description</th>
+            <th scope="col">Lien</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Application Live Pad</td>
+            <td>Outil de déclenchement de pads et samples audio en direct.</td>
+            <td><a href="https://play.google.com/store/apps/details?id=com.aubjective.padvia&hl=fr" target="_blank" >Voir le projet</a></td>
+          </tr>
+          <tr>
+            <td>Système d'enregistrement multipiste</td>
+            <td>Configuration audio 18 pistes pour captations live et répétitions.</td>
+            <td><a href="https://helpx.adobe.com/fr/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html" target="_blank" >Voir le projet</a></td>
+          </tr>
+          <tr>
+            <td>Audit Web &amp; Réseaux sociaux</td>
+            <td>Analyse de performance, ergonomie et visibilité numérique.</td>
+            <td><a href="https://digital-mixing.com/live/18931-enregistrer-un-concert-en-multipiste-sur-behringer-xr18-mr18-le-guide-15-09-2026/" target="_blank" >Voir le projet</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="cv">
+      <h2>CV</h2>
+      <p>
+        <a href="resume.pdf" download>Télécharger mon CV (PDF)</a>
+      </p>
+
+      <div>
+        <h3>Présentation audio</h3>
+        <audio controls>
+          <source src="presentation.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="/envoyer-message" method="post">
+        <div>
+          <label for="nom">Nom :</label>
+          <input type="text" id="nom" name="nom"  />
+        </div>
+
+        <div>
+          <label for="email">Adresse e-mail :</label>
+          <input type="email" id="email" name="email"  />
+        </div>
+
+        <div>
+          <label for="message">Message :</label><br>
+          <textarea id="message" name="message" rows="5" ></textarea>
+        </div><br>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 John d'Arc. Tous droits réservés.</p>
+  </footer>
+<br>
+    <!-- Pour la section Contact, j'ai conservé la proposition de l'IA incluant un menu déroulant <select>,
+  des textes indicatifs placeholder et une organisation claire avec des balises <p> et <br>.
+    J'ai simplement modifié les exemples affichés dans les champs et adapté les options de sujet à mes projets personnels.-->
+    <br>
+    <!--
+    
+    
+    -->
+</body>
+</html>
